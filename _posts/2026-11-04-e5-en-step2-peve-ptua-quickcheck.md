@@ -83,3 +83,5 @@ Before the full runs, just some documented notes on certain inconsistencies:
 3. Whether dropping every methylation feature with a missing value is intended.
 
 Going to ask the lab about what settings to use for full runs.
+
+<a href="https://robertslab.github.io/resources/Agentic-Coding-Tools/#five-level-rubric"><img alt="AI Use L4: Substantial" src="https://img.shields.io/badge/AI%20Use-L4%20Substantial-red"></a>
