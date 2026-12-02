@@ -106,3 +106,5 @@ uncommitted version of the script, and they can't be reproduced exactly. From he
 
 Make a new version of the script that can handle the other two species, and check that it gives
 identical results on *A. pulchra*.
+
+<a href="https://robertslab.github.io/resources/Agentic-Coding-Tools/#five-level-rubric"><img alt="AI Use L4: Substantial" src="https://img.shields.io/badge/AI%20Use-L4%20Substantial-red"></a>
